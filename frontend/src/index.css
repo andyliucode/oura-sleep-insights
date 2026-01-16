@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+@layer components {
+  .card {
+    @apply bg-gray-800 rounded-xl p-4 shadow-lg;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+
+  .badge-good {
+    @apply bg-green-900 text-green-200;
+  }
+
+  .badge-okay {
+    @apply bg-yellow-900 text-yellow-200;
+  }
+
+  .badge-poor {
+    @apply bg-red-900 text-red-200;
+  }
+}
